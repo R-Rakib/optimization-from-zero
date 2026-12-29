@@ -1,0 +1,12 @@
+@page{size:7.5in 9.25in;margin:.85in .78in .8in;@bottom-center{content:counter(page);font:10pt SS;color:#5b6475}}
+@page cover{margin:0;@bottom-center{content:""}}
+html{scroll-behavior:auto}body{font-size:11pt;line-height:1.48}main{max-width:none;padding:0}
+pre{font-size:8.7pt;line-height:1.42;padding:.6em .8em}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.chapter{break-before:page}.partp{break-before:page;height:7.4in;display:flex;flex-direction:column;justify-content:center;color:var(--ac)}.partp h1{font-size:30pt;margin:.1em 0}.partp p{color:var(--fg);font-size:13pt;max-width:30em}.partp .big{font-size:80pt;line-height:1;margin:0;color:var(--ac)}
+h2,h3,h4,.ch{break-after:avoid}.fig,tr,.q,.widget,.frow,figure{break-inside:avoid}.box.story,.box.key,.box.warn{break-inside:avoid}.cell,.box{overflow:visible;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cell .fig img{max-height:3.6in}.fig img{max-height:4in}.copy,.run,.widget input,.widget button,.widget textarea{display:none!important}.widget label{grid-template-columns:12em 4em}
+.keyp{display:block;font-size:.86em;border-top:1px solid var(--line);padding-top:.5em}.ex{display:none!important}.opt{border:0;background:none;padding:.05em .4em;margin:0}
+.wlink{display:block;color:var(--mut);font-size:.88em}p{orphans:2;widows:2}
+.cover{page:cover;height:9.25in;width:7.5in;background:#12305a;color:#fff;padding:.9in .8in;position:relative;break-after:page}.cover h1{font-size:50pt;margin:0;color:#fff;line-height:1}.cover .s{font-size:17pt;color:#ffd58a;margin:.3em 0 0}.cover svg{position:absolute;left:0;right:0;bottom:1.5in;width:7.5in}.cover .by{position:absolute;bottom:.6in;font-size:13pt}
+.ptoc a{display:flex;gap:.6em;color:var(--fg);text-decoration:none;font-size:10.6pt;line-height:1.5}.ptoc a.s{padding-left:2.2em;color:var(--mut);font-size:9.6pt;line-height:1.38}.ptoc a u{flex:1;border-bottom:1px dotted #aab;text-decoration:none;margin-bottom:.35em}.ptoc h3{margin:1em 0 .2em;break-after:avoid;color:var(--ac)}.ptoc a.c{font-weight:600;color:var(--ac);margin-top:.45em;break-after:avoid}
+.fb{font-size:.84em;padding:.35em .55em;max-width:11em}.frow{gap:.25em}.fg{gap:.25em}

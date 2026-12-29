@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glossary · Optimization from Zero</title><meta name="description" content=""><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script>try{for(const k of['theme','colour']){const v=JSON.parse(localStorage.getItem('ofz-'+k));if(v)document.documentElement.dataset[k]=v}}catch{}</script></head><body class="p1"><div class="top"><button id="menu">Contents</button><b><a href="index.html">Optimization from Zero</a></b><i></i><button id="col">Colours: rich</button><button id="dark">Dark / light</button><a class="b hm" href="https://github.com/R-Rakib/optimization-from-zero">GitHub</a></div><div class="wrap"><nav class="side" aria-label="Contents"><input id="q" type="search" placeholder="Search the book" aria-label="Search the book"><div id="hits"></div><a href="index.html">Contents</a><h5 class="p1">Part 1. Foundations of Optimisation</h5><a class="p1" data-c="01-first-model" href="01-first-model.html">1. What Operations Research Is, and Your First Model</a><a class="p1" data-c="02-modelling-in-python" href="02-modelling-in-python.html">2. Building Models in Python</a><a class="p1" data-c="03-simplex" href="03-simplex.html">3. Linear Programming and the Simplex Method</a><a class="p1" data-c="04-duality" href="04-duality.html">4. Duality and Sensitivity, or What Is It Worth?</a><a class="p1" data-c="05-integer-modelling" href="05-integer-modelling.html">5. Integer Programming and the Art of Modelling</a><a class="p1" data-c="06-branch-and-bound" href="06-branch-and-bound.html">6. Branch and Bound, Cuts, and How to Read a Solver</a><h5 class="p2">Part 2. Networks, Schedules and Routes</h5><a class="p2" data-c="07-networks" href="07-networks.html">7. Networks, Paths, Flows and Assignments</a><a class="p2" data-c="08-scheduling" href="08-scheduling.html">8. Scheduling, Who Does What, and When</a><a class="p2" data-c="09-routing" href="09-routing.html">9. The Travelling Salesman and Vehicle Routing</a><a class="p2" data-c="10-location" href="10-location.html">10. Location and Network Design</a><h5 class="p3">Part 3. Advanced Methods</h5><a class="p3" data-c="11-nonlinear" href="11-nonlinear.html">11. Nonlinear and Convex Optimisation</a><a class="p3" data-c="12-multiobjective" href="12-multiobjective.html">12. Many Goals at Once</a><a class="p3" data-c="13-mcdm" href="13-mcdm.html">13. Choosing Among Alternatives, AHP, TOPSIS, VIKOR</a><a class="p3" data-c="14-heuristics" href="14-heuristics.html">14. Heuristics and Metaheuristics</a><a class="p3" data-c="15-benders" href="15-benders.html">15. Benders Decomposition</a><a class="p3" data-c="16-column-generation" href="16-column-generation.html">16. Column Generation and Lagrangian Relaxation</a><a class="p3" data-c="17-dynamic-programming" href="17-dynamic-programming.html">17. Dynamic Programming and Decisions Over Time</a><a class="p3" data-c="18-stochastic" href="18-stochastic.html">18. Stochastic Programming</a><a class="p3" data-c="19-robust" href="19-robust.html">19. Robust and Distributionally Robust Optimisation</a><a class="p3" data-c="20-simulation" href="20-simulation.html">20. Queues, Simulation, and Optimising a Simulation</a><a class="p3" data-c="21-games" href="21-games.html">21. Game Theory and Bilevel Optimisation</a><h5 class="p4">Part 4. Supply Chain Optimisation</h5><a class="p4" data-c="22-inventory" href="22-inventory.html">22. Forecasting and Inventory</a><a class="p4" data-c="23-production" href="23-production.html">23. Production Planning and Lot Sizing</a><a class="p4" data-c="24-network-design" href="24-network-design.html">24. Supply Chain Network Design</a><a class="p4" data-c="25-closed-loop" href="25-closed-loop.html">25. Closed-Loop, Green and Circular Supply Chains</a><a class="p4" data-c="26-resilience" href="26-resilience.html">26. Risk, Disruption and Resilience</a><a class="p4" data-c="27-coordination" href="27-coordination.html">27. Coordination, Contracts and the Bullwhip Effect</a><a class="p4" data-c="28-public-logistics" href="28-public-logistics.html">28. Waste, Relief and Blood, Logistics for People</a><h5 class="p5">Part 5. Optimisation Meets AI</h5><a class="p5" data-c="29-predict-optimise" href="29-predict-optimise.html">29. From Prediction to Decision</a><a class="p5" data-c="30-learning-to-optimise" href="30-learning-to-optimise.html">30. Learning to Optimise, Neural Networks Meet Solvers</a><a class="p5" data-c="31-llm-modelling" href="31-llm-modelling.html">31. Language Models as Modelling Assistants</a><a class="p5" data-c="32-solvers" href="32-solvers.html">32. Solvers, Speed, GPUs and Quantum Computers</a><h5 class="p6">Part 6. Doing Research</h5><a class="p6" data-c="33-research-gap" href="33-research-gap.html">33. Finding a Research Question</a><a class="p6" data-c="34-experiments" href="34-experiments.html">34. Computational Experiments That Convince</a><a class="p6" data-c="35-writing" href="35-writing.html">35. Writing, Publishing and Being Trusted</a><a class="p6" data-c="36-research-project" href="36-research-project.html">36. A Complete Research Project</a><h5>More</h5><a href="glossary.html">Glossary</a><a href="about.html">About and sources</a></nav><main><h1>Glossary</h1>
+<p>Short meanings of the words that matter most. The number shows the chapter that explains the word.</p>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ablation study</strong></td>
+<td>Switching off one part of a method at a time to see what it contributes</td>
+<td>34</td>
+</tr>
+<tr>
+<td><strong>AHP</strong></td>
+<td>A way to get weights from pairwise comparisons</td>
+<td>13</td>
+</tr>
+<tr>
+<td><strong>ALNS</strong></td>
+<td>A heuristic that destroys and repairs a part of the plan, and learns which moves work</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>Benders decomposition</strong></td>
+<td>A master problem guesses, and an easy subproblem teaches it with cuts</td>
+<td>15</td>
+</tr>
+<tr>
+<td><strong>Big-M</strong></td>
+<td>A large number that switches a rule on or off with a binary variable</td>
+<td>5</td>
+</tr>
+<tr>
+<td><strong>Bilevel problem</strong></td>
+<td>One optimisation inside the rules of another: leader and follower</td>
+<td>21</td>
+</tr>
+<tr>
+<td><strong>Binary variable</strong></td>
+<td>A decision that is 0 or 1</td>
+<td>1, 5</td>
+</tr>
+<tr>
+<td><strong>Bound</strong></td>
+<td>A value that the optimum cannot beat</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>Branch and bound</strong></td>
+<td>Splitting a problem and throwing away parts that cannot win</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>Budget of uncertainty</strong></td>
+<td>How many values may take their worst case together</td>
+<td>19</td>
+</tr>
+<tr>
+<td><strong>Bullwhip effect</strong></td>
+<td>Orders vary more and more, the farther we are from the customer</td>
+<td>27</td>
+</tr>
+<tr>
+<td><strong>Chance constraint</strong></td>
+<td>A rule that must hold with a given probability</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Closed-loop supply chain</strong></td>
+<td>Forward and return flows planned together</td>
+<td>25</td>
+</tr>
+<tr>
+<td><strong>Column generation</strong></td>
+<td>Creating useful variables only when they are needed</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Complementary slackness</strong></td>
+<td>A rule with room to spare has the price zero</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Constraint</strong></td>
+<td>A rule that every plan must obey</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Constraint programming</strong></td>
+<td>Solving with logic and deduction, strong for scheduling</td>
+<td>8</td>
+</tr>
+<tr>
+<td><strong>Convex</strong></td>
+<td>Shaped like a bowl; every local optimum is global</td>
+<td>11</td>
+</tr>
+<tr>
+<td><strong>Critical ratio</strong></td>
+<td>The best service level, from the costs of too few and too many</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>Cutting plane</strong></td>
+<td>An extra rule that removes fractional solutions only</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>CVaR</strong></td>
+<td>The average cost in the worst cases, for example the worst 5%</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Decision-focused learning</strong></td>
+<td>Training a forecast for the quality of the decision</td>
+<td>29</td>
+</tr>
+<tr>
+<td><strong>Decision variable</strong></td>
+<td>A number that the model may choose</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Dominated</strong></td>
+<td>Beaten by another plan in at least one goal and in none better</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>Double marginalisation</strong></td>
+<td>Two profit margins make the chain order too little</td>
+<td>27</td>
+</tr>
+<tr>
+<td><strong>Dual price</strong></td>
+<td>The value of one more unit of a limited resource</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Dynamic programming</strong></td>
+<td>Solving a chain of decisions backwards, from the last to the first</td>
+<td>17</td>
+</tr>
+<tr>
+<td><strong>Echelon</strong></td>
+<td>A stage of a supply chain, with everything after it</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>ε-constraint method</strong></td>
+<td>One goal is minimised, the others become limits</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>EOQ</strong></td>
+<td>The order size that balances ordering and storage costs</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>Facility location</strong></td>
+<td>Deciding where to open sites and who is served from where</td>
+<td>10</td>
+</tr>
+<tr>
+<td><strong>Feasible</strong></td>
+<td>Obeys all rules</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Fill rate</strong></td>
+<td>The share of units delivered at once from stock</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>Gap</strong></td>
+<td>The distance between the best plan and the bound</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>Heuristic</strong></td>
+<td>A method that is usually good and promises nothing</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>Hypervolume</strong></td>
+<td>The area that a Pareto front dominates; used to compare fronts</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>Infeasible</strong></td>
+<td>No plan obeys all rules</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Inventory routing</strong></td>
+<td>Stock and routes decided together</td>
+<td>9, 28</td>
+</tr>
+<tr>
+<td><strong>KKT conditions</strong></td>
+<td>The signs of an optimum in a problem with rules</td>
+<td>11</td>
+</tr>
+<tr>
+<td><strong>Lagrangian relaxation</strong></td>
+<td>Turning a difficult rule into a price</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Linear programme (LP)</strong></td>
+<td>A model with straight lines only</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Little's law</strong></td>
+<td>Units in the system = arrival rate × time in the system</td>
+<td>20</td>
+</tr>
+<tr>
+<td><strong>Lot sizing</strong></td>
+<td>How much to produce at once, when starting costs something</td>
+<td>23</td>
+</tr>
+<tr>
+<td><strong>Markov decision process</strong></td>
+<td>Decisions over time, when chance has a part</td>
+<td>17</td>
+</tr>
+<tr>
+<td><strong>McCormick envelope</strong></td>
+<td>Four planes around a product of two variables</td>
+<td>11</td>
+</tr>
+<tr>
+<td><strong>Metaheuristic</strong></td>
+<td>A general recipe for leaving local optima</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>MILP</strong></td>
+<td>A linear model in which some variables must be whole</td>
+<td>1, 5</td>
+</tr>
+<tr>
+<td><strong>Nash equilibrium</strong></td>
+<td>Nobody can improve alone</td>
+<td>21</td>
+</tr>
+<tr>
+<td><strong>Newsvendor</strong></td>
+<td>One order before an uncertain demand</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>NP-hard</strong></td>
+<td>No known method is fast for all large cases</td>
+<td>5</td>
+</tr>
+<tr>
+<td><strong>Objective</strong></td>
+<td>What is made as small or as large as possible</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>p-median</strong></td>
+<td>Placing p sites for the smallest average distance</td>
+<td>10</td>
+</tr>
+<tr>
+<td><strong>Pareto front</strong></td>
+<td>All plans that nobody beats in every goal</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>PDLP</strong></td>
+<td>A first-order method for very large LPs, good for GPUs</td>
+<td>32</td>
+</tr>
+<tr>
+<td><strong>Performance profile</strong></td>
+<td>A curve that shows how often a method is close to the best</td>
+<td>34</td>
+</tr>
+<tr>
+<td><strong>Pricing problem</strong></td>
+<td>The search for a new useful column</td>
+<td>16</td>
+</tr>
+<tr>
+<td><strong>Progressive hedging</strong></td>
+<td>Scenarios are solved alone and pulled together step by step</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Reduced cost</strong></td>
+<td>How far a variable is from being attractive</td>
+<td>4</td>
+</tr>
+<tr>
+<td><strong>Regret</strong></td>
+<td>The extra cost of deciding without knowing the truth</td>
+<td>29</td>
+</tr>
+<tr>
+<td><strong>Relaxation</strong></td>
+<td>The easier problem that appears when rules are dropped</td>
+<td>5</td>
+</tr>
+<tr>
+<td><strong>Resilience</strong></td>
+<td>Losing performance in a shock and recovering quickly</td>
+<td>26</td>
+</tr>
+<tr>
+<td><strong>Return rate</strong></td>
+<td>The share of sold products that come back</td>
+<td>25</td>
+</tr>
+<tr>
+<td><strong>Ripple effect</strong></td>
+<td>A failure that travels down the chain</td>
+<td>26</td>
+</tr>
+<tr>
+<td><strong>Robust optimisation</strong></td>
+<td>A plan that works for every value in a set</td>
+<td>19</td>
+</tr>
+<tr>
+<td><strong>Rolling horizon</strong></td>
+<td>Plan several periods, do the first, plan again</td>
+<td>23</td>
+</tr>
+<tr>
+<td><strong>SAA</strong></td>
+<td>Replacing a distribution by samples</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Safety stock</strong></td>
+<td>Stock against surprises</td>
+<td>22</td>
+</tr>
+<tr>
+<td><strong>Scenario</strong></td>
+<td>One possible future</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Shapley value</strong></td>
+<td>A fair share of a common cost or profit</td>
+<td>21</td>
+</tr>
+<tr>
+<td><strong>Simplex method</strong></td>
+<td>Walking from corner to corner of the feasible region</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>Simulated annealing</strong></td>
+<td>Accepting worse plans sometimes, less and less often</td>
+<td>14</td>
+</tr>
+<tr>
+<td><strong>SPO+</strong></td>
+<td>A loss function that trains forecasts for decisions</td>
+<td>29</td>
+</tr>
+<tr>
+<td><strong>(s, S) policy</strong></td>
+<td>When the stock is at s or below, fill it up to S</td>
+<td>17</td>
+</tr>
+<tr>
+<td><strong>Subtour</strong></td>
+<td>A small circle that does not visit all cities</td>
+<td>9</td>
+</tr>
+<tr>
+<td><strong>Time to survive</strong></td>
+<td>How long the chain can serve without a failed node</td>
+<td>26</td>
+</tr>
+<tr>
+<td><strong>TOPSIS</strong></td>
+<td>Ranking by the distance to the best and the worst case</td>
+<td>13</td>
+</tr>
+<tr>
+<td><strong>Totally unimodular</strong></td>
+<td>A structure that gives whole solutions for free</td>
+<td>5, 7</td>
+</tr>
+<tr>
+<td><strong>Two-stage model</strong></td>
+<td>Decide, see what happens, react</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Valid inequality</strong></td>
+<td>A rule that all whole-number plans obey anyway</td>
+<td>5, 6</td>
+</tr>
+<tr>
+<td><strong>VIKOR</strong></td>
+<td>Ranking by average regret and worst regret</td>
+<td>13</td>
+</tr>
+<tr>
+<td><strong>VRP</strong></td>
+<td>Finding routes for several vehicles</td>
+<td>9</td>
+</tr>
+<tr>
+<td><strong>VSS</strong></td>
+<td>What we gain by planning with scenarios and not with averages</td>
+<td>18</td>
+</tr>
+<tr>
+<td><strong>Warm start</strong></td>
+<td>Giving the solver a good plan at the beginning</td>
+<td>6, 32</td>
+</tr>
+<tr>
+<td><strong>Wasserstein distance</strong></td>
+<td>How much sand must be moved to turn one distribution into another</td>
+<td>19</td>
+</tr>
+</tbody>
+</table></main></div><script src="widgets.js"></script><script src="app.js"></script></body></html>

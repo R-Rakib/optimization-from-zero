@@ -1,0 +1,16 @@
+jupyterlab
+numpy
+scipy
+pandas>=2.2
+matplotlib>=3.9
+highspy>=1.10
+ortools
+cvxpy
+networkx
+pulp>=3
+pyomo
+pymoo
+simpy
+statsmodels
+scikit-learn>=1.6
+torch

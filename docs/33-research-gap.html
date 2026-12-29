@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>33. Finding a Research Question · Optimization from Zero</title><meta name="description" content="&quot;What is my gap?&quot; is the question that costs students the most sleep. A gap is not a missing word in a title. This chapter gives you a way to find one that is worth a year of your life."><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script>try{for(const k of['theme','colour']){const v=JSON.parse(localStorage.getItem('ofz-'+k));if(v)document.documentElement.dataset[k]=v}}catch{}</script></head><body class="p6" data-ch="33-research-gap"><div class="top"><button id="menu">Contents</button><b><a href="index.html">Optimization from Zero</a></b><i></i><button id="col">Colours: rich</button><button id="dark">Dark / light</button><a class="b hm" href="https://github.com/R-Rakib/optimization-from-zero">GitHub</a></div><div class="wrap"><nav class="side" aria-label="Contents"><input id="q" type="search" placeholder="Search the book" aria-label="Search the book"><div id="hits"></div><a href="index.html">Contents</a><h5 class="p1">Part 1. Foundations of Optimisation</h5><a class="p1" data-c="01-first-model" href="01-first-model.html">1. What Operations Research Is, and Your First Model</a><a class="p1" data-c="02-modelling-in-python" href="02-modelling-in-python.html">2. Building Models in Python</a><a class="p1" data-c="03-simplex" href="03-simplex.html">3. Linear Programming and the Simplex Method</a><a class="p1" data-c="04-duality" href="04-duality.html">4. Duality and Sensitivity, or What Is It Worth?</a><a class="p1" data-c="05-integer-modelling" href="05-integer-modelling.html">5. Integer Programming and the Art of Modelling</a><a class="p1" data-c="06-branch-and-bound" href="06-branch-and-bound.html">6. Branch and Bound, Cuts, and How to Read a Solver</a><h5 class="p2">Part 2. Networks, Schedules and Routes</h5><a class="p2" data-c="07-networks" href="07-networks.html">7. Networks, Paths, Flows and Assignments</a><a class="p2" data-c="08-scheduling" href="08-scheduling.html">8. Scheduling, Who Does What, and When</a><a class="p2" data-c="09-routing" href="09-routing.html">9. The Travelling Salesman and Vehicle Routing</a><a class="p2" data-c="10-location" href="10-location.html">10. Location and Network Design</a><h5 class="p3">Part 3. Advanced Methods</h5><a class="p3" data-c="11-nonlinear" href="11-nonlinear.html">11. Nonlinear and Convex Optimisation</a><a class="p3" data-c="12-multiobjective" href="12-multiobjective.html">12. Many Goals at Once</a><a class="p3" data-c="13-mcdm" href="13-mcdm.html">13. Choosing Among Alternatives, AHP, TOPSIS, VIKOR</a><a class="p3" data-c="14-heuristics" href="14-heuristics.html">14. Heuristics and Metaheuristics</a><a class="p3" data-c="15-benders" href="15-benders.html">15. Benders Decomposition</a><a class="p3" data-c="16-column-generation" href="16-column-generation.html">16. Column Generation and Lagrangian Relaxation</a><a class="p3" data-c="17-dynamic-programming" href="17-dynamic-programming.html">17. Dynamic Programming and Decisions Over Time</a><a class="p3" data-c="18-stochastic" href="18-stochastic.html">18. Stochastic Programming</a><a class="p3" data-c="19-robust" href="19-robust.html">19. Robust and Distributionally Robust Optimisation</a><a class="p3" data-c="20-simulation" href="20-simulation.html">20. Queues, Simulation, and Optimising a Simulation</a><a class="p3" data-c="21-games" href="21-games.html">21. Game Theory and Bilevel Optimisation</a><h5 class="p4">Part 4. Supply Chain Optimisation</h5><a class="p4" data-c="22-inventory" href="22-inventory.html">22. Forecasting and Inventory</a><a class="p4" data-c="23-production" href="23-production.html">23. Production Planning and Lot Sizing</a><a class="p4" data-c="24-network-design" href="24-network-design.html">24. Supply Chain Network Design</a><a class="p4" data-c="25-closed-loop" href="25-closed-loop.html">25. Closed-Loop, Green and Circular Supply Chains</a><a class="p4" data-c="26-resilience" href="26-resilience.html">26. Risk, Disruption and Resilience</a><a class="p4" data-c="27-coordination" href="27-coordination.html">27. Coordination, Contracts and the Bullwhip Effect</a><a class="p4" data-c="28-public-logistics" href="28-public-logistics.html">28. Waste, Relief and Blood, Logistics for People</a><h5 class="p5">Part 5. Optimisation Meets AI</h5><a class="p5" data-c="29-predict-optimise" href="29-predict-optimise.html">29. From Prediction to Decision</a><a class="p5" data-c="30-learning-to-optimise" href="30-learning-to-optimise.html">30. Learning to Optimise, Neural Networks Meet Solvers</a><a class="p5" data-c="31-llm-modelling" href="31-llm-modelling.html">31. Language Models as Modelling Assistants</a><a class="p5" data-c="32-solvers" href="32-solvers.html">32. Solvers, Speed, GPUs and Quantum Computers</a><h5 class="p6">Part 6. Doing Research</h5><a class="p6 on" data-c="33-research-gap" href="33-research-gap.html">33. Finding a Research Question</a><a class="sub" href="#c33-what-a-gap-is-and-what-it-is-not">What a gap is, and what it is not</a><a class="sub" href="#c33-four-sources-of-good-questions">Four sources of good questions</a><a class="sub" href="#c33-search-like-a-detective">Search like a detective</a><a class="sub" href="#c33-read-in-three-passes">Read in three passes</a><a class="sub" href="#c33-the-gap-table">The gap table</a><a class="sub" href="#c33-from-gap-to-question">From gap to question</a><a class="sub" href="#c33-where-the-field-is-moving">Where the field is moving</a><a class="sub" href="#c33-going-deeper-let-the-computer-help-with-the-reading">Going deeper: let the computer help with the reading</a><a class="p6" data-c="34-experiments" href="34-experiments.html">34. Computational Experiments That Convince</a><a class="p6" data-c="35-writing" href="35-writing.html">35. Writing, Publishing and Being Trusted</a><a class="p6" data-c="36-research-project" href="36-research-project.html">36. A Complete Research Project</a><h5>More</h5><a href="glossary.html">Glossary</a><a href="about.html">About and sources</a></nav><main><header class="chead"><p class="pt">Part 6 · Doing Research</p><h1 id="ch33"><span>33</span>Finding a Research Question</h1><p class="lead">"What is my gap?" is the question that costs students the most sleep. A gap is not a missing word in a title. This chapter gives you a way to find one that is worth a year of your life.</p><div class="goals"><b>In this chapter you will</b><ul><li>Search the literature systematically</li><li>Read papers quickly and well</li><li>Build a gap table</li><li>Turn a gap into a question that can be answered</li></ul></div></header><div class="acts"><a class="btn pr" download href="notebooks/33-research-gap.ipynb">Download practice notebook</a><a class="btn" href="https://colab.research.google.com/github/R-Rakib/optimization-from-zero/blob/main/notebooks/33-research-gap.ipynb">Open in Colab</a><a class="btn" href="https://github.com/R-Rakib/optimization-from-zero/blob/main/scripts/33-research-gap.py">Code on GitHub</a></div><p><small>Press Run on any code block to run it here in the browser. You can edit the code first.</small></p><h2 id="c33-what-a-gap-is-and-what-it-is-not"><span class="no">33.1</span> What a gap is, and what it is not</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Weak</th>
+<th>Strong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Nobody has combined A, B, C, D and E in one model"</td>
+<td>"Models assume that returns do not depend on quality. Our data show that they do, and this changes the best design"</td>
+</tr>
+<tr>
+<td>"First study for country X"</td>
+<td>"In country X, small collectors do most of the work. Existing models cannot represent them, because ..."</td>
+</tr>
+<tr>
+<td>"We use a new algorithm"</td>
+<td>"Existing exact methods stop at 50 sites. Real networks have 400"</td>
+</tr>
+</tbody>
+</table></div>
+<p>The weak ones describe what is <strong>missing</strong>. The strong ones explain <strong>why it matters</strong>. A gap is an unanswered question for which the answer would change a decision, a theory or a method.</p><section class="box story"><h4>Everyday picture: The missing dish</h4><p>A cook says: "No restaurant in town serves fish with chocolate and mustard." True. But perhaps there is a reason. Another cook says: "Office workers here have 20 minutes, and every lunch takes 40." The second one has found a gap. The first one has found an empty cell in a table.</p></section><h2 id="c33-four-sources-of-good-questions"><span class="no">33.2</span> Four sources of good questions</h2>
+<ol>
+<li><strong>A practical problem.</strong> Talk to a planner. Ask: "Which decision annoys you every week?" and "What do you do when the plan fails?"</li>
+<li><strong>An assumption that is wrong.</strong> Read the assumptions of ten papers. Which one would make a practitioner laugh?</li>
+<li><strong>A limit of a method.</strong> Too slow, too small, no guarantee.</li>
+<li><strong>Contradicting results.</strong> Two papers say the opposite. Find out when each is right.</li>
+</ol>
+<h2 id="c33-search-like-a-detective"><span class="no">33.3</span> Search like a detective</h2>
+<p><strong>Step 1: words.</strong> Write the topic as groups of synonyms. Join with OR inside a group, and with AND between the groups.</p><div class="cell plain"><div class="ch"><span>Search string</span></div><pre class="hl">("closed-loop" OR "reverse logistics" OR remanufactur*)
+AND ("network design" OR "facility location")
+AND (uncertain* OR stochastic OR robust OR resilien*)
+</pre></div><p><strong>Step 2: places.</strong> Scopus and Web of Science (with your library), Google Scholar (broad, but it cannot be repeated exactly), and OpenAlex, Semantic Scholar and Crossref, which are free and can be used by a programme.</p><div class="cell" data-k="0"><div class="ch"><span>Code 33.1</span><i></i><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">requests</span>
+
+<span class="n">r</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
+    <span class="s2">"https://api.openalex.org/works"</span><span class="p">,</span>
+    <span class="n">params</span><span class="o">=</span><span class="p">{</span>
+        <span class="s2">"search"</span><span class="p">:</span> <span class="s1">'"closed-loop supply chain" AND "network design" AND resilience'</span><span class="p">,</span>
+        <span class="s2">"filter"</span><span class="p">:</span> <span class="s2">"from_publication_date:2020-01-01,type:article"</span><span class="p">,</span>
+        <span class="s2">"sort"</span><span class="p">:</span> <span class="s2">"cited_by_count:desc"</span><span class="p">,</span>
+        <span class="s2">"per-page"</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+<span class="k">for</span> <span class="n">w</span> <span class="ow">in</span> <span class="n">r</span><span class="o">.</span><span class="n">json</span><span class="p">()[</span><span class="s2">"results"</span><span class="p">][:</span><span class="mi">10</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">w</span><span class="p">[</span><span class="s2">"publication_year"</span><span class="p">],</span> <span class="n">w</span><span class="p">[</span><span class="s2">"cited_by_count"</span><span class="p">],</span> <span class="n">w</span><span class="p">[</span><span class="s2">"title"</span><span class="p">],</span> <span class="n">w</span><span class="p">[</span><span class="s2">"doi"</span><span class="p">])</span>
+</pre><div class="nr"><b>Not run for this book.</b> needs the internet</div><div class="res"></div></div><p><strong>Step 3: snowball.</strong> Take the five best papers. Look <strong>backward</strong> (what do they cite?) and <strong>forward</strong> (who cites them?). After two rounds, the same names return. Then you are nearly complete.</p>
+<p><strong>Step 4: write down what you did.</strong> Database, date, search string, number of hits, reasons for exclusion. The <strong>PRISMA</strong> diagram is the standard for systematic reviews.</p>
+<h2 id="c33-read-in-three-passes"><span class="no">33.4</span> Read in three passes</h2>
+<ol>
+<li><strong>Five minutes:</strong> title, abstract, figures, conclusion. Is it relevant? Most papers end here.</li>
+<li><strong>One hour:</strong> the model, the assumptions, the experiments. Skip the proofs. Write a card.</li>
+<li><strong>A day:</strong> only for the three to five papers that you build on. Reproduce one result with code.</li>
+</ol><div class="cell plain"><div class="ch"><span>A reading card</span></div><pre class="hl">Question:        What did they want to know?
+Model:           sets, decisions, objectives, uncertainty
+Method:          exact? heuristic? size of the solved cases?
+Data:            real, public, random?
+Main finding:    one sentence in YOUR words
+Hidden limit:    what do they NOT say, or say in half a sentence?
+Useful for me:   baseline? data? idea?
+</pre></div><p>The line "hidden limit" is where your gap lives.</p>
+<h2 id="c33-the-gap-table"><span class="no">33.5</span> The gap table</h2>
+<p>Put the papers in rows and the properties in columns. Here is a small table with papers that this book cites. (The marks are my own short reading. For your thesis, make your own from the full texts.)</p><div class="cell" data-k="1"><div class="ch"><span>Code 33.2</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">itertools</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">cols</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"year"</span><span class="p">,</span>
+    <span class="s2">"network"</span><span class="p">,</span>
+    <span class="s2">"reverse flow"</span><span class="p">,</span>
+    <span class="s2">"uncertain"</span><span class="p">,</span>
+    <span class="s2">"disruption"</span><span class="p">,</span>
+    <span class="s2">"emissions"</span><span class="p">,</span>
+    <span class="s2">"exact method"</span><span class="p">,</span>
+    <span class="s2">"real data"</span><span class="p">,</span>
+<span class="p">]</span>
+<span class="n">T</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="p">[</span>
+        <span class="p">[</span><span class="s2">"Geoffrion &amp; Graves"</span><span class="p">,</span> <span class="mi">1974</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Shen et al."</span><span class="p">,</span> <span class="mi">2003</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Savaskan et al."</span><span class="p">,</span> <span class="mi">2004</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Snyder &amp; Daskin"</span><span class="p">,</span> <span class="mi">2005</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Tomlin"</span><span class="p">,</span> <span class="mi">2006</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Zeng &amp; Zhao"</span><span class="p">,</span> <span class="mi">2013</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Simchi-Levi et al."</span><span class="p">,</span> <span class="mi">2015</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+        <span class="p">[</span><span class="s2">"Graves &amp; Willems"</span><span class="p">,</span> <span class="mi">2000</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+    <span class="p">],</span>
+    <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"paper"</span><span class="p">]</span> <span class="o">+</span> <span class="n">cols</span><span class="p">,</span>
+<span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"paper"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">T</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+<span class="n">topics</span> <span class="o">=</span> <span class="n">cols</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">pairs that appear together least often:"</span><span class="p">)</span>
+<span class="n">pairs</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span> <span class="nb">int</span><span class="p">((</span><span class="n">T</span><span class="p">[</span><span class="n">a</span><span class="p">]</span> <span class="o">&amp;</span> <span class="n">T</span><span class="p">[</span><span class="n">b</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">itertools</span><span class="o">.</span><span class="n">combinations</span><span class="p">(</span><span class="n">topics</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="p">}</span>
+<span class="k">for</span> <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">),</span> <span class="n">n</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">pairs</span><span class="o">.</span><span class="n">items</span><span class="p">(),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">q</span><span class="p">:</span> <span class="n">q</span><span class="p">[</span><span class="mi">1</span><span class="p">])[:</span><span class="mi">6</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2"> + </span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">n</span><span class="si">}</span><span class="s2"> paper(s)"</span><span class="p">)</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">                    year  network  reverse flow  uncertain  disruption  emissions  exact method  real data
+paper                                                                                                     
+Geoffrion &amp; Graves  1974        1             0          0           0          0             1          1
+Shen et al.         2003        1             0          1           0          0             1          0
+Savaskan et al.     2004        0             1          0           0          0             1          0
+Snyder &amp; Daskin     2005        1             0          0           1          0             1          0
+Tomlin              2006        0             0          1           1          0             1          0
+Zeng &amp; Zhao         2013        1             0          1           0          0             1          0
+Simchi-Levi et al.  2015        1             0          0           1          0             1          1
+Graves &amp; Willems    2000        1             0          1           0          0             1          1
+
+pairs that appear together least often:
+  network + reverse flow: 0 paper(s)
+  network + emissions: 0 paper(s)
+  reverse flow + uncertain: 0 paper(s)
+  reverse flow + disruption: 0 paper(s)
+  reverse flow + emissions: 0 paper(s)
+  reverse flow + real data: 0 paper(s)</pre></div></div><p>With 80 papers, this little programme shows you the empty corners. But now the real work begins. For each empty cell ask three questions.</p>
+<ol>
+<li><strong>Is it empty for a good reason?</strong> Perhaps it is unimportant, or impossible to measure.</li>
+<li><strong>Would the answer change anything?</strong> For whom?</li>
+<li><strong>Can I do it</strong> with my data, my time and my skills?</li>
+</ol><section class="box warn"><h4>Common mistake: The combination trap</h4><p>"Multi-period, multi-product, multi-objective, fuzzy, robust, sustainable, resilient, with blockchain." Reviewers are tired of such titles. Each extra word needs a reason, and an experiment that shows its effect. A model with <strong>two</strong> new elements that are deeply understood is worth more than one with nine.</p></section><h2 id="c33-from-gap-to-question"><span class="no">33.6</span> From gap to question</h2>
+<p>A good research question can be answered with "yes", "no" or a number, and it can <strong>fail</strong>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Vague</th>
+<th>Sharp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"To study resilience in recycling networks"</td>
+<td>"How much must a recycling network pay to keep 90% of its service when any single centre fails?"</td>
+</tr>
+<tr>
+<td>"To develop an efficient algorithm"</td>
+<td>"Does adding scenario-wise cuts reduce the time to a 1% gap on networks with more than 200 sites?"</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use this sentence and fill the gaps: <em>We study</em> <strong>[decision]</strong> <em>for</em> <strong>[who]</strong> <em>under</em> <strong>[difficulty]</strong>. <em>Present models</em> <strong>[limit]</strong>. <em>We</em> <strong>[idea]</strong>, <em>and we find that</em> <strong>[result with a number]</strong>.</p>
+<p>If you cannot yet write the last part, write your <strong>guess</strong>. It is your hypothesis.</p>
+<h2 id="c33-where-the-field-is-moving"><span class="no">33.7</span> Where the field is moving</h2>
+<p>This is a personal selection, from recent reviews and from what appears in the journals. Use it as a starting point for your search, not as a list of finished topics.</p>
+<ul>
+<li><strong>Resilient closed loops.</strong> Recent systematic reviews (for example Dang and colleagues, 2026) say that most resilience studies look at forward flows only.</li>
+<li><strong>Decision-dependent uncertainty.</strong> Our action changes the probabilities: maintenance, deposits, trust.</li>
+<li><strong>Prediction and optimisation as one system</strong> (Chapter 29), with real data and strong baselines.</li>
+<li><strong>Learning inside solvers</strong> (Chapter 30), and generalisation to new sizes.</li>
+<li><strong>Reliable language model assistants</strong> (Chapter 31).</li>
+<li><strong>Digital twins with real feedback.</strong> Recent reviews (Roman and colleagues, 2025; Liu and colleagues, 2026) discuss how far the word is from the practice.</li>
+<li><strong>Fairness</strong> in humanitarian and public logistics (Chapter 28), tested with the people concerned.</li>
+<li><strong>Informal sectors and small firms</strong> in the Global South, which hardly appear in the models.</li>
+<li><strong>Reproducibility.</strong> Repeating famous computational studies with modern solvers is useful, publishable and educational.</li>
+</ul>
+<h2 id="c33-going-deeper-let-the-computer-help-with-the-reading"><span class="no">33.8</span> Going deeper: let the computer help with the reading</h2><p class="lvl">Intermediate to advanced. Beginners may skip this section on a first reading.</p>
+<p>With hundreds of abstracts, simple text methods save days. <strong>TF-IDF</strong> turns each title or abstract into a vector of important words. Similar vectors mean similar topics. We test it on 24 real titles from this book.</p><div class="cell" data-k="2"><div class="ch"><span>Code 33.3</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.cluster</span><span class="w"> </span><span class="kn">import</span> <span class="n">KMeans</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.feature_extraction.text</span><span class="w"> </span><span class="kn">import</span> <span class="n">TfidfVectorizer</span>
+
+<span class="n">titles</span> <span class="o">=</span> <span class="s2">"""Solution of a large-scale traveling-salesman problem|Scheduling of vehicles from a central depot to a number of delivery points|An adaptive large neighborhood search heuristic for the pickup and delivery problem with time windows|Hybrid genetic search for the vehicle routing problem|Attention learn to solve routing problems|Neural combinatorial optimization algorithms for solving vehicle routing problems</span>
+<span class="s2">Multicommodity distribution system design by Benders decomposition|Facility location and supply chain management a review|Supply chain network design under uncertainty|Reliability models for facility location the expected failure cost case|A joint location inventory model|The maximal covering location problem</span>
+<span class="s2">Closed-loop supply chain models with product remanufacturing|The evolution of closed-loop supply chain research|Reverse logistics and closed-loop supply chain a review|Resilience in closed-loop supply chain a systematic literature review|Closing the gap a review of the literature on closed-loop supply chains|Quantitative models for reverse logistics a review</span>
+<span class="s2">Solving two-stage robust optimization problems using a column-and-constraint generation method|The price of robustness|Data-driven distributionally robust optimization using the Wasserstein metric|Robust convex optimization|Optimization of conditional value-at-risk|Monte Carlo bounding techniques for stochastic programs"""</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span>
+    <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"|"</span>
+<span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span>
+    <span class="s2">"|"</span>
+<span class="p">)</span>
+<span class="n">V</span> <span class="o">=</span> <span class="n">TfidfVectorizer</span><span class="p">(</span>
+    <span class="n">stop_words</span><span class="o">=</span><span class="s2">"english"</span><span class="p">,</span> <span class="n">ngram_range</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">sublinear_tf</span><span class="o">=</span><span class="kc">True</span>
+<span class="p">)</span>
+<span class="n">X</span> <span class="o">=</span> <span class="n">V</span><span class="o">.</span><span class="n">fit_transform</span><span class="p">(</span><span class="n">titles</span><span class="p">)</span>
+<span class="n">km</span> <span class="o">=</span> <span class="n">KMeans</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">n_init</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+<span class="n">words</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="n">V</span><span class="o">.</span><span class="n">get_feature_names_out</span><span class="p">())</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span>
+        <span class="sa">f</span><span class="s2">"group </span><span class="si">{</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="p">(</span><span class="n">km</span><span class="o">.</span><span class="n">labels_</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2"> titles): </span><span class="si">{</span><span class="s1">', '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">words</span><span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="o">-</span><span class="n">km</span><span class="o">.</span><span class="n">cluster_centers_</span><span class="p">[</span><span class="n">k</span><span class="p">])[:</span><span class="mi">5</span><span class="p">]])</span><span class="si">}</span><span class="s2">"</span>
+    <span class="p">)</span>
+<span class="n">q</span> <span class="o">=</span> <span class="n">V</span><span class="o">.</span><span class="n">transform</span><span class="p">([</span><span class="s2">"robust closed-loop supply chain under disruption"</span><span class="p">])</span>
+<span class="n">best</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="o">-</span><span class="p">(</span><span class="n">X</span> <span class="o">@</span> <span class="n">q</span><span class="o">.</span><span class="n">T</span><span class="p">)</span><span class="o">.</span><span class="n">toarray</span><span class="p">()[:,</span> <span class="mi">0</span><span class="p">])[:</span><span class="mi">3</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"closest to my idea:"</span><span class="p">)</span>
+<span class="p">[</span><span class="nb">print</span><span class="p">(</span><span class="s2">"  -"</span><span class="p">,</span> <span class="n">titles</span><span class="p">[</span><span class="n">i</span><span class="p">])</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">best</span><span class="p">]</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">group 1 (5 titles): routing, problem, routing problems, vehicle, vehicle routing
+group 2 (6 titles): closed loop, closed, loop, loop supply, supply
+group 3 (4 titles): optimization, robust, convex, convex optimization, robust convex
+group 4 (9 titles): location, design, price robustness, price, robustness
+closest to my idea:
+  - The evolution of closed-loop supply chain research
+  - Reverse logistics and closed-loop supply chain a review
+  - Closed-loop supply chain models with product remanufacturing</pre><pre class="out">[None, None, None]</pre></div></div><p>Titles alone are thin. With abstracts the groups become clean, and with sentence embeddings even better. <strong>Active learning</strong> goes one step further: you mark 20 papers as "relevant" or "not", a classifier sorts the rest, you mark the top ones, and so on. The free tool <em>ASReview</em> does this for screening.</p>
+<p><strong>Language models as reading helpers.</strong> They are good at explaining a paragraph, at comparing two methods, and at finding words for a search. They are <strong>not</strong> a source. Never cite a paper that you have not opened. Check title, authors, year and DOI of each reference by hand. An invented reference in a thesis can end a career before it begins.</p><section class="box challenge"><h4>Challenge</h4><p>Do a mini systematic review in one weekend: one question, one database, one search string, at most 60 hits, a PRISMA diagram, a gap table with 15 papers, and one page of text. Give it to your supervisor on Monday. It is the best possible start for a conversation.</p></section><section class="box quiz"><h4>Quick check</h4><div class="q" data-a="1"><p><b>1.</b> Which gap is the strongest?</p><button class="opt"><b>A</b> <span>"No study uses fuzzy numbers for our city"</span></button><button class="opt"><b>B</b> <span>"Models assume a constant return rate, but it depends on the price, and this changes the design"</span></button><button class="opt"><b>C</b> <span>"There are few papers from 2026"</span></button><p class="ex">It names a wrong assumption and its consequence.</p></div><div class="q" data-a="1"><p><b>2.</b> What does forward snowballing mean?</p><button class="opt"><b>A</b> <span>Reading the references of a paper</span></button><button class="opt"><b>B</b> <span>Finding newer papers that cite it</span></button><button class="opt"><b>C</b> <span>Sorting papers by year</span></button><p class="ex">Backward looks at the references, forward at the citations.</p></div><div class="q" data-a="2"><p><b>3.</b> An AI assistant gives you a perfect reference. What do you do?</p><button class="opt"><b>A</b> <span>Cite it</span></button><button class="opt"><b>B</b> <span>Ask the assistant if it is real</span></button><button class="opt"><b>C</b> <span>Open the DOI and read the paper</span></button><p class="ex">Invented references look exactly like real ones.</p></div><p class="keyp"><em>Key.</em> <b>1</b> B: It names a wrong assumption and its consequence.  <b>2</b> B: Backward looks at the references, forward at the citations.  <b>3</b> C: Invented references look exactly like real ones.</p></section><section class="box try"><h4>Your turn</h4><ol>
+<li>Write the "We study ..." sentence for your present project. Show it to somebody outside your field.</li>
+<li>Make reading cards for three papers from the lists in Part 4 of this book.</li>
+<li>Add three papers of your own to the gap table and run it again.</li>
+</ol></section><details class="box answer"><summary>Answers</summary><p>There is no single answer here. A good test: after reading your sentence, a friend should be able to tell you <strong>who</strong> could use the result, and <strong>what</strong> would prove you wrong.</p></details><section class="box papers"><h4>Read next</h4><ul>
+<li>M. J. Page et al. (2021), <a href="https://doi.org/10.1136/bmj.n71"><em>The PRISMA 2020 statement</em></a>, BMJ 372.</li>
+<li>S. Keshav (2007), <em>How to Read a Paper</em>, ACM SIGCOMM Computer Communication Review 37(3). Two pages that save months.</li>
+<li>E.-A. Roman et al. (2025), <a href="https://doi.org/10.3390/logistics9010022"><em>State of the Art of Digital Twins in Improving Supply Chain Resilience</em></a>, Logistics 9(1).</li>
+<li>Book: W. C. Booth et al., <em>The Craft of Research</em> (University of Chicago Press).</li>
+</ul></section><div class="acts"><button class="btn" id="done">Mark chapter as finished</button></div><div class="pn"><a class="btn" href="32-solvers.html">← 32. Solvers, Speed, GPUs and Quantum Computers</a><a class="btn pr" href="34-experiments.html">34. Computational Experiments That Convince →</a></div></main></div><script src="widgets.js"></script><script src="app.js"></script></body></html>

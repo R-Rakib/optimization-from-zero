@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>35. Writing, Publishing and Being Trusted · Optimization from Zero</title><meta name="description" content="Good research that nobody understands does not exist. This chapter shows how to write an optimisation paper, how to answer reviewers, and how to make your work repeatable."><link rel="stylesheet" href="katex/katex.min.css"><link rel="stylesheet" href="style.css"><script>try{for(const k of['theme','colour']){const v=JSON.parse(localStorage.getItem('ofz-'+k));if(v)document.documentElement.dataset[k]=v}}catch{}</script></head><body class="p6" data-ch="35-writing"><div class="top"><button id="menu">Contents</button><b><a href="index.html">Optimization from Zero</a></b><i></i><button id="col">Colours: rich</button><button id="dark">Dark / light</button><a class="b hm" href="https://github.com/R-Rakib/optimization-from-zero">GitHub</a></div><div class="wrap"><nav class="side" aria-label="Contents"><input id="q" type="search" placeholder="Search the book" aria-label="Search the book"><div id="hits"></div><a href="index.html">Contents</a><h5 class="p1">Part 1. Foundations of Optimisation</h5><a class="p1" data-c="01-first-model" href="01-first-model.html">1. What Operations Research Is, and Your First Model</a><a class="p1" data-c="02-modelling-in-python" href="02-modelling-in-python.html">2. Building Models in Python</a><a class="p1" data-c="03-simplex" href="03-simplex.html">3. Linear Programming and the Simplex Method</a><a class="p1" data-c="04-duality" href="04-duality.html">4. Duality and Sensitivity, or What Is It Worth?</a><a class="p1" data-c="05-integer-modelling" href="05-integer-modelling.html">5. Integer Programming and the Art of Modelling</a><a class="p1" data-c="06-branch-and-bound" href="06-branch-and-bound.html">6. Branch and Bound, Cuts, and How to Read a Solver</a><h5 class="p2">Part 2. Networks, Schedules and Routes</h5><a class="p2" data-c="07-networks" href="07-networks.html">7. Networks, Paths, Flows and Assignments</a><a class="p2" data-c="08-scheduling" href="08-scheduling.html">8. Scheduling, Who Does What, and When</a><a class="p2" data-c="09-routing" href="09-routing.html">9. The Travelling Salesman and Vehicle Routing</a><a class="p2" data-c="10-location" href="10-location.html">10. Location and Network Design</a><h5 class="p3">Part 3. Advanced Methods</h5><a class="p3" data-c="11-nonlinear" href="11-nonlinear.html">11. Nonlinear and Convex Optimisation</a><a class="p3" data-c="12-multiobjective" href="12-multiobjective.html">12. Many Goals at Once</a><a class="p3" data-c="13-mcdm" href="13-mcdm.html">13. Choosing Among Alternatives, AHP, TOPSIS, VIKOR</a><a class="p3" data-c="14-heuristics" href="14-heuristics.html">14. Heuristics and Metaheuristics</a><a class="p3" data-c="15-benders" href="15-benders.html">15. Benders Decomposition</a><a class="p3" data-c="16-column-generation" href="16-column-generation.html">16. Column Generation and Lagrangian Relaxation</a><a class="p3" data-c="17-dynamic-programming" href="17-dynamic-programming.html">17. Dynamic Programming and Decisions Over Time</a><a class="p3" data-c="18-stochastic" href="18-stochastic.html">18. Stochastic Programming</a><a class="p3" data-c="19-robust" href="19-robust.html">19. Robust and Distributionally Robust Optimisation</a><a class="p3" data-c="20-simulation" href="20-simulation.html">20. Queues, Simulation, and Optimising a Simulation</a><a class="p3" data-c="21-games" href="21-games.html">21. Game Theory and Bilevel Optimisation</a><h5 class="p4">Part 4. Supply Chain Optimisation</h5><a class="p4" data-c="22-inventory" href="22-inventory.html">22. Forecasting and Inventory</a><a class="p4" data-c="23-production" href="23-production.html">23. Production Planning and Lot Sizing</a><a class="p4" data-c="24-network-design" href="24-network-design.html">24. Supply Chain Network Design</a><a class="p4" data-c="25-closed-loop" href="25-closed-loop.html">25. Closed-Loop, Green and Circular Supply Chains</a><a class="p4" data-c="26-resilience" href="26-resilience.html">26. Risk, Disruption and Resilience</a><a class="p4" data-c="27-coordination" href="27-coordination.html">27. Coordination, Contracts and the Bullwhip Effect</a><a class="p4" data-c="28-public-logistics" href="28-public-logistics.html">28. Waste, Relief and Blood, Logistics for People</a><h5 class="p5">Part 5. Optimisation Meets AI</h5><a class="p5" data-c="29-predict-optimise" href="29-predict-optimise.html">29. From Prediction to Decision</a><a class="p5" data-c="30-learning-to-optimise" href="30-learning-to-optimise.html">30. Learning to Optimise, Neural Networks Meet Solvers</a><a class="p5" data-c="31-llm-modelling" href="31-llm-modelling.html">31. Language Models as Modelling Assistants</a><a class="p5" data-c="32-solvers" href="32-solvers.html">32. Solvers, Speed, GPUs and Quantum Computers</a><h5 class="p6">Part 6. Doing Research</h5><a class="p6" data-c="33-research-gap" href="33-research-gap.html">33. Finding a Research Question</a><a class="p6" data-c="34-experiments" href="34-experiments.html">34. Computational Experiments That Convince</a><a class="p6 on" data-c="35-writing" href="35-writing.html">35. Writing, Publishing and Being Trusted</a><a class="sub" href="#c35-a-paper-is-an-answer">A paper is an answer</a><a class="sub" href="#c35-the-abstract-in-six-sentences">The abstract in six sentences</a><a class="sub" href="#c35-a-model-section-that-can-be-rebuilt">A model section that can be rebuilt</a><a class="sub" href="#c35-tables-from-code-not-by-hand">Tables from code, not by hand</a><a class="sub" href="#c35-language">Language</a><a class="sub" href="#c35-choosing-a-journal">Choosing a journal</a><a class="sub" href="#c35-answering-reviewers">Answering reviewers</a><a class="sub" href="#c35-repeatable-research">Repeatable research</a><a class="sub" href="#c35-going-deeper-ethics-and-strategy">Going deeper: ethics and strategy</a><a class="p6" data-c="36-research-project" href="36-research-project.html">36. A Complete Research Project</a><h5>More</h5><a href="glossary.html">Glossary</a><a href="about.html">About and sources</a></nav><main><header class="chead"><p class="pt">Part 6 · Doing Research</p><h1 id="ch35"><span>35</span>Writing, Publishing and Being Trusted</h1><p class="lead">Good research that nobody understands does not exist. This chapter shows how to write an optimisation paper, how to answer reviewers, and how to make your work repeatable.</p><div class="goals"><b>In this chapter you will</b><ul><li>Structure a paper</li><li>Write a model section that can be rebuilt</li><li>Answer reviewers calmly</li><li>Publish code and data</li></ul></div></header><div class="acts"><a class="btn pr" download href="notebooks/35-writing.ipynb">Download practice notebook</a><a class="btn" href="https://colab.research.google.com/github/R-Rakib/optimization-from-zero/blob/main/notebooks/35-writing.ipynb">Open in Colab</a><a class="btn" href="https://github.com/R-Rakib/optimization-from-zero/blob/main/scripts/35-writing.py">Code on GitHub</a></div><p><small>Press Run on any code block to run it here in the browser. You can edit the code first.</small></p><h2 id="c35-a-paper-is-an-answer"><span class="no">35.1</span> A paper is an answer</h2>
+<p>A reader has one question: <em>what do you know that I did not know before?</em> Everything in the paper serves this answer.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Must answer</th>
+<th>Common mistake</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Title</strong></td>
+<td>what, for whom, how</td>
+<td>nine fashionable words</td>
+</tr>
+<tr>
+<td><strong>Abstract</strong></td>
+<td>problem, idea, result <strong>with a number</strong></td>
+<td>only promises</td>
+</tr>
+<tr>
+<td><strong>Introduction</strong></td>
+<td>why it matters, the gap, the contributions</td>
+<td>two pages about global warming</td>
+</tr>
+<tr>
+<td><strong>Literature</strong></td>
+<td>how others tried, where they stop</td>
+<td>a list: "A did this. B did that."</td>
+</tr>
+<tr>
+<td><strong>Problem and model</strong></td>
+<td>assumptions, notation, constraints explained</td>
+<td>symbols that were never defined</td>
+</tr>
+<tr>
+<td><strong>Method</strong></td>
+<td>why this one, how it works</td>
+<td>a textbook copy</td>
+</tr>
+<tr>
+<td><strong>Experiments</strong></td>
+<td>questions, setting, results</td>
+<td>tables without words</td>
+</tr>
+<tr>
+<td><strong>Insights</strong></td>
+<td>what should a manager do now?</td>
+<td>repeating the numbers</td>
+</tr>
+<tr>
+<td><strong>Conclusion</strong></td>
+<td>answer, limits, next steps</td>
+<td>new results</td>
+</tr>
+</tbody>
+</table></div><section class="box story"><h4>Everyday picture: The lift</h4><p>You step into a lift with the director. You have twenty seconds. "We looked at how the city collects waste. If trucks skip half-empty bins but take the neighbours along, they drive as far as today and half as many bins overflow." The doors open. If you can say this, you can write the paper. If you cannot, more tables will not help.</p></section><p><strong>The order of writing</strong> is not the order of reading: first the figures and tables, then the experiments, the model, the method, the literature, the introduction, and at the very end the abstract.</p>
+<h2 id="c35-the-abstract-in-six-sentences"><span class="no">35.2</span> The abstract in six sentences</h2>
+<ol>
+<li>The situation, and why it is important.</li>
+<li>The problem that is not solved.</li>
+<li>What you do.</li>
+<li>How you do it.</li>
+<li>The main result, <strong>with a number</strong>.</li>
+<li>What it means for others.</li>
+</ol>
+<h2 id="c35-a-model-section-that-can-be-rebuilt"><span class="no">35.3</span> A model section that can be rebuilt</h2>
+<ul>
+<li>State the <strong>assumptions</strong> as a numbered list. For each: is it realistic, and what happens if it is wrong?</li>
+<li>One <strong>notation table</strong>: sets, parameters (with units), decisions (with type).</li>
+<li>After each constraint, one sentence in words.</li>
+<li>Give each symbol <strong>one</strong> meaning. Do not use <span class="katex"><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span> for time and for trucks.</li>
+<li>Say how large the model is: number of variables, binaries, constraints.</li>
+</ul>
+<p>A small programme can test your notation. It compares the symbols in the formulas with the table.</p><div class="cell" data-k="0"><div class="ch"><span>Code 35.1</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="sa">r</span><span class="s2">"""\min \sum_</span><span class="si">{j}</span><span class="s2"> f_j y_j + \sum_{i,j} c_</span><span class="si">{ij}</span><span class="s2"> d_i x_</span><span class="si">{ij}</span><span class="s2"> + \sum_</span><span class="si">{i}</span><span class="s2"> p_i u_i</span>
+<span class="s2">\sum_</span><span class="si">{j}</span><span class="s2"> x_</span><span class="si">{ij}</span><span class="s2"> + u_i = 1 \forall i</span>
+<span class="s2">\sum_</span><span class="si">{i}</span><span class="s2"> d_i x_</span><span class="si">{ij}</span><span class="s2"> \le s_j y_j \forall j"""</span>
+<span class="n">table</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"f"</span><span class="p">:</span> <span class="s2">"opening cost"</span><span class="p">,</span>
+    <span class="s2">"c"</span><span class="p">:</span> <span class="s2">"transport cost"</span><span class="p">,</span>
+    <span class="s2">"d"</span><span class="p">:</span> <span class="s2">"demand"</span><span class="p">,</span>
+    <span class="s2">"x"</span><span class="p">:</span> <span class="s2">"share served"</span><span class="p">,</span>
+    <span class="s2">"y"</span><span class="p">:</span> <span class="s2">"site open"</span><span class="p">,</span>
+    <span class="s2">"s"</span><span class="p">:</span> <span class="s2">"capacity"</span><span class="p">,</span>
+    <span class="s2">"i"</span><span class="p">:</span> <span class="s2">"customer"</span><span class="p">,</span>
+    <span class="s2">"j"</span><span class="p">:</span> <span class="s2">"site"</span><span class="p">,</span>
+    <span class="s2">"w"</span><span class="p">:</span> <span class="s2">"waiting time"</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">used</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span>
+    <span class="n">re</span><span class="o">.</span><span class="n">findall</span><span class="p">(</span>
+        <span class="sa">r</span><span class="s2">"(?&lt;![</span><span class="se">\\</span><span class="s2">a-zA-Z])[a-zA-Z](?![a-zA-Z])"</span><span class="p">,</span>
+        <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">"</span><span class="se">\\</span><span class="s2">[a-zA-Z]+"</span><span class="p">,</span> <span class="s2">" "</span><span class="p">,</span> <span class="n">model</span><span class="p">),</span>
+    <span class="p">)</span>
+<span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"used but not in the table:"</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">used</span> <span class="o">-</span> <span class="nb">set</span><span class="p">(</span><span class="n">table</span><span class="p">)))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"in the table but never used:"</span><span class="p">,</span> <span class="nb">sorted</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">table</span><span class="p">)</span> <span class="o">-</span> <span class="n">used</span><span class="p">))</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">used but not in the table: [&#x27;p&#x27;, &#x27;u&#x27;]
+in the table but never used: [&#x27;w&#x27;]</pre></div></div><h2 id="c35-tables-from-code-not-by-hand"><span class="no">35.4</span> Tables from code, not by hand</h2>
+<p>Never type results. A copied number is wrong sooner or later. Let the code write the table, and let the paper include the file.</p><div class="cell" data-k="1"><div class="ch"><span>Code 35.2</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">res</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span>
+    <span class="p">{</span>
+        <span class="s2">"Instance"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"S1"</span><span class="p">,</span> <span class="s2">"S2"</span><span class="p">,</span> <span class="s2">"M1"</span><span class="p">],</span>
+        <span class="s2">"MILP gap (%)"</span><span class="p">:</span> <span class="p">[</span><span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">4.812</span><span class="p">],</span>
+        <span class="s2">"Heuristic gap (%)"</span><span class="p">:</span> <span class="p">[</span><span class="mf">0.31</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.204</span><span class="p">],</span>
+        <span class="s2">"Time (s)"</span><span class="p">:</span> <span class="p">[</span><span class="mf">12.44</span><span class="p">,</span> <span class="mf">30.9</span><span class="p">,</span> <span class="mi">600</span><span class="p">],</span>
+    <span class="p">}</span>
+<span class="p">)</span>  <span class="c1"># invented numbers, only to show the format</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">latex</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">bold</span><span class="p">):</span>
+    <span class="n">lines</span> <span class="o">=</span> <span class="p">[</span>
+        <span class="sa">r</span><span class="s2">"\begin</span><span class="si">{tabular}</span><span class="s2">{l"</span> <span class="o">+</span> <span class="s2">"r"</span> <span class="o">*</span> <span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">+</span> <span class="s2">"}"</span><span class="p">,</span>
+        <span class="sa">r</span><span class="s2">"\toprule"</span><span class="p">,</span>
+        <span class="s2">" &amp; "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"%"</span><span class="p">,</span> <span class="sa">r</span><span class="s2">"\%"</span><span class="p">)</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="o">+</span> <span class="sa">r</span><span class="s2">" </span><span class="se">\\</span><span class="s2">"</span><span class="p">,</span>
+        <span class="sa">r</span><span class="s2">"\midrule"</span><span class="p">,</span>
+    <span class="p">]</span>
+    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+        <span class="n">low</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">]</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">bold</span><span class="p">)</span>
+        <span class="n">lines</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+            <span class="s2">" &amp; "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span>
+                <span class="p">(</span>
+                    <span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">]</span>
+                    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">],</span> <span class="nb">str</span><span class="p">)</span>
+                    <span class="k">else</span> <span class="p">(</span>
+                        <span class="sa">rf</span><span class="s2">"\textbf</span><span class="se">{{</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="se">}}</span><span class="si">}</span><span class="s2">"</span>
+                        <span class="k">if</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">bold</span> <span class="ow">and</span> <span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">]</span> <span class="o">==</span> <span class="n">low</span>
+                        <span class="k">else</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span>
+                    <span class="p">)</span>
+                <span class="p">)</span>
+                <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span>
+            <span class="p">)</span>
+            <span class="o">+</span> <span class="sa">r</span><span class="s2">" </span><span class="se">\\</span><span class="s2">"</span>
+        <span class="p">)</span>
+    <span class="k">return</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">lines</span> <span class="o">+</span> <span class="p">[</span><span class="sa">r</span><span class="s2">"\bottomrule"</span><span class="p">,</span> <span class="sa">r</span><span class="s2">"\end</span><span class="si">{tabular}</span><span class="s2">"</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">latex</span><span class="p">(</span><span class="n">res</span><span class="p">,</span> <span class="p">[</span><span class="s2">"MILP gap (%)"</span><span class="p">,</span> <span class="s2">"Heuristic gap (%)"</span><span class="p">]))</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">\begin{tabular}{lrrr}
+\toprule
+Instance &amp; MILP gap (\%) &amp; Heuristic gap (\%) &amp; Time (s) \\
+\midrule
+S1 &amp; \textbf{0.00} &amp; 0.31 &amp; 12.44 \\
+S2 &amp; \textbf{0.00} &amp; \textbf{0.00} &amp; 30.90 \\
+M1 &amp; 4.81 &amp; \textbf{1.20} &amp; 600.00 \\
+\bottomrule
+\end{tabular}</pre></div></div><h2 id="c35-language"><span class="no">35.5</span> Language</h2>
+<ul>
+<li>Short sentences. One idea in each.</li>
+<li>Prefer verbs: "we compare", not "a comparison is carried out".</li>
+<li>Strong words need proof: <em>novel, optimal, significant, efficient, robust, real-time</em>. Each has a technical meaning here.</li>
+<li>Tell what each table shows: "Table 3 shows that ...", not "Table 3 shows the results".</li>
+</ul>
+<p>A little test for dangerous words:</p><div class="cell" data-k="2"><div class="ch"><span>Code 35.3</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="n">WATCH</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"optimal"</span><span class="p">:</span> <span class="s2">"is the gap really 0?"</span><span class="p">,</span>
+    <span class="s2">"significant"</span><span class="p">:</span> <span class="s2">"did you run a test?"</span><span class="p">,</span>
+    <span class="s2">"novel"</span><span class="p">:</span> <span class="s2">"let the reader decide"</span><span class="p">,</span>
+    <span class="s2">"obviously"</span><span class="p">:</span> <span class="s2">"delete"</span><span class="p">,</span>
+    <span class="s2">"real-time"</span><span class="p">:</span> <span class="s2">"how many milliseconds?"</span><span class="p">,</span>
+    <span class="s2">"efficient"</span><span class="p">:</span> <span class="s2">"compared with what?"</span><span class="p">,</span>
+    <span class="s2">"always"</span><span class="p">:</span> <span class="s2">"one counterexample is enough"</span><span class="p">,</span>
+    <span class="s2">"proves"</span><span class="p">:</span> <span class="s2">"a proof, or an experiment?"</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">draft</span> <span class="o">=</span> <span class="s2">"Our novel algorithm is efficient and always finds the optimal solution. The improvement is significant, which obviously proves the value of the approach."</span>
+<span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="sa">r</span><span class="s2">"(?&lt;=\.)\s"</span><span class="p">,</span> <span class="n">draft</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">w</span><span class="p">,</span> <span class="n">q</span> <span class="ow">in</span> <span class="n">WATCH</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="k">if</span> <span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">rf</span><span class="s2">"\b</span><span class="si">{</span><span class="n">w</span><span class="si">}</span><span class="s2">\b"</span><span class="p">,</span> <span class="n">s</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">I</span><span class="p">):</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">w</span><span class="si">:</span><span class="s2">12</span><span class="si">}</span><span class="s2"> -&gt; </span><span class="si">{</span><span class="n">q</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">optimal      -&gt; is the gap really 0?
+novel        -&gt; let the reader decide
+efficient    -&gt; compared with what?
+always       -&gt; one counterexample is enough
+significant  -&gt; did you run a test?
+obviously    -&gt; delete
+proves       -&gt; a proof, or an experiment?</pre></div></div><h2 id="c35-choosing-a-journal"><span class="no">35.6</span> Choosing a journal</h2>
+<p>Look at your own reference list. Where do the papers appear on which you build? This is your audience. Read the "aims and scope" and three recent issues. Ask your library about fees and agreements. Be careful with journals that write to <strong>you</strong>, promise a review in five days, and ask for money. The checklist <em>Think. Check. Submit.</em> helps.</p>
+<p>Only one journal at a time. A preprint on arXiv or Optimization Online is usually allowed. Check the rules of the journal.</p>
+<h2 id="c35-answering-reviewers"><span class="no">35.7</span> Answering reviewers</h2>
+<p>Most papers are rejected or need a major revision. This is normal, also for professors.</p>
+<ol>
+<li>Read the letter. Close it. Sleep.</li>
+<li>Copy <strong>every</strong> comment into a document. Answer each one.</li>
+<li>Thank briefly, answer directly, and quote the changed text with the page number.</li>
+<li>If the reviewer misunderstood something, your text was unclear. Change the text.</li>
+<li>You may disagree, politely, with a reason or an experiment.</li>
+</ol><div class="cell plain"><div class="ch"><span>Answers that work</span></div><pre class="hl">Comment 2.3: The assumption of independent disruptions is unrealistic.
+Answer: We agree. We added regional events that hit all sites in a flood zone
+(Section 3.2, page 9). The optimal number of protected sites rises from 2 to 3
+(new Table 5). The main conclusion does not change.
+
+Comment 2.4: The authors should compare with a genetic algorithm.
+Answer: We added this comparison (Table 6), with equal time limits and 10 seeds.
+</pre></div><p>(This exchange is invented as an example.)</p>
+<h2 id="c35-repeatable-research"><span class="no">35.8</span> Repeatable research</h2>
+<p>Somebody else, or you in two years, must be able to press a button and get the same table.</p><figure class="fig flow"><div class="frow"><span class="fg"><span class="fb">data/<small>raw, never changed</small></span></span><span class="fg"><span class="ar">→</span><span class="fb">src/<small>model, methods</small></span></span><span class="fg"><span class="ar">→</span><span class="fb">run.py<small>seeds, settings</small></span></span><span class="fg"><span class="ar">→</span><span class="fb">results/<small>csv files</small></span></span><span class="fg"><span class="ar">→</span><span class="fb">paper/<small>tables, figures</small></span></span></div><figcaption><b>Figure 35.1</b> A project that can be repeated</figcaption></figure><ul>
+<li>Fix the <strong>seeds</strong>. Write down the versions of Python, packages and the solver.</li>
+<li>Store every run with <strong>all</strong> its settings.</li>
+<li>Put the code on GitHub, and a frozen version on <strong>Zenodo</strong>, which gives a DOI.</li>
+<li>Add a licence and a README with three commands: install, run, make tables.</li>
+<li>If the data are secret, publish a generator that creates similar data.</li>
+</ul><div class="cell" data-k="3"><div class="ch"><span>Code 35.4</span><i></i><button class="run">Run</button><button class="copy">Copy</button></div><pre class="hl"><span class="kn">import</span><span class="w"> </span><span class="nn">hashlib</span><span class="o">,</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">platform</span><span class="o">,</span><span class="w"> </span><span class="nn">sys</span><span class="o">,</span><span class="w"> </span><span class="nn">tempfile</span><span class="o">,</span><span class="w"> </span><span class="nn">pathlib</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">experiment</span><span class="p">(</span><span class="n">cfg</span><span class="p">):</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">cfg</span><span class="p">[</span><span class="s2">"seed"</span><span class="p">])</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">uniform</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">cfg</span><span class="p">[</span><span class="s2">"size"</span><span class="p">])</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"mean"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">mean</span><span class="p">()),</span> <span class="mi">6</span><span class="p">),</span>
+        <span class="s2">"max"</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">max</span><span class="p">()),</span> <span class="mi">6</span><span class="p">),</span>
+    <span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">logged</span><span class="p">(</span><span class="n">cfg</span><span class="p">,</span> <span class="n">folder</span><span class="p">):</span>
+    <span class="n">key</span> <span class="o">=</span> <span class="n">hashlib</span><span class="o">.</span><span class="n">sha256</span><span class="p">(</span>
+        <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">cfg</span><span class="p">,</span> <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">encode</span><span class="p">()</span>
+    <span class="p">)</span><span class="o">.</span><span class="n">hexdigest</span><span class="p">()[:</span><span class="mi">10</span><span class="p">]</span>
+    <span class="n">f</span> <span class="o">=</span> <span class="n">pathlib</span><span class="o">.</span><span class="n">Path</span><span class="p">(</span><span class="n">folder</span><span class="p">)</span> <span class="o">/</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">.json"</span>
+    <span class="k">if</span> <span class="n">f</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+        <span class="k">return</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">f</span><span class="o">.</span><span class="n">read_text</span><span class="p">())[</span><span class="s2">"result"</span><span class="p">],</span> <span class="s2">"from the log"</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="p">{</span>
+        <span class="s2">"config"</span><span class="p">:</span> <span class="n">cfg</span><span class="p">,</span>
+        <span class="s2">"result"</span><span class="p">:</span> <span class="n">experiment</span><span class="p">(</span><span class="n">cfg</span><span class="p">),</span>
+        <span class="s2">"python"</span><span class="p">:</span> <span class="n">platform</span><span class="o">.</span><span class="n">python_version</span><span class="p">(),</span>
+        <span class="s2">"numpy"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">__version__</span><span class="p">,</span>
+    <span class="p">}</span>
+    <span class="n">f</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">out</span><span class="p">[</span><span class="s2">"result"</span><span class="p">],</span> <span class="s2">"calculated"</span>
+
+<span class="k">with</span> <span class="n">tempfile</span><span class="o">.</span><span class="n">TemporaryDirectory</span><span class="p">()</span> <span class="k">as</span> <span class="n">d</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">cfg</span> <span class="ow">in</span> <span class="p">(</span>
+        <span class="p">{</span><span class="s2">"seed"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">100</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">"seed"</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">100</span><span class="p">},</span>
+        <span class="p">{</span><span class="s2">"seed"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"size"</span><span class="p">:</span> <span class="mi">100</span><span class="p">},</span>
+    <span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="n">cfg</span><span class="p">,</span> <span class="o">*</span><span class="n">logged</span><span class="p">(</span><span class="n">cfg</span><span class="p">,</span> <span class="n">d</span><span class="p">))</span>
+</pre><div class="res"><div class="ol">Output</div><pre class="out">{&#x27;seed&#x27;: 1, &#x27;size&#x27;: 100} {&#x27;mean&#x27;: 0.513069, &#x27;max&#x27;: 0.980737} calculated
+{&#x27;seed&#x27;: 2, &#x27;size&#x27;: 100} {&#x27;mean&#x27;: 0.479539, &#x27;max&#x27;: 0.981883} calculated
+{&#x27;seed&#x27;: 1, &#x27;size&#x27;: 100} {&#x27;mean&#x27;: 0.513069, &#x27;max&#x27;: 0.980737} from the log</pre></div></div><p>The name of each file is a fingerprint of its settings. If the settings are the same, nothing is calculated twice. If your computer stops at night, the study continues in the morning.</p>
+<h2 id="c35-going-deeper-ethics-and-strategy"><span class="no">35.9</span> Going deeper: ethics and strategy</h2><p class="lvl">Intermediate to advanced. Beginners may skip this section on a first reading.</p>
+<p><strong>What is not allowed.</strong> Inventing or "correcting" data. Hiding runs that do not fit. Copying text, also your own old text, without saying so. Sending the same paper to two journals. Selling or giving away authorship. Adding citations because a reviewer or editor wants more citations for himself: ask the editor for help in this case.</p>
+<p><strong>Who is an author?</strong> People who made a real contribution and can defend the work. Discuss the order of names <strong>before</strong> you start. The <strong>CRediT</strong> list (concept, method, software, writing ...) makes contributions visible.</p>
+<p><strong>AI tools.</strong> Follow the policy of the journal, and declare the use. You are responsible for every sentence, every formula and every reference. Do not upload other people's unpublished manuscripts, for example papers that you review, into public tools.</p>
+<p><strong>Salami.</strong> One strong paper brings more than four thin slices. But a thesis with one long model can honestly give two papers if they answer <strong>two questions</strong>, for example one about the method and one about the insights.</p>
+<p><strong>Three supporting documents</strong> that professors love: a one-page project summary, a clean GitHub repository, and a poster. If you apply for a master's or PhD position, they show more than your grades.</p><section class="box challenge"><h4>Challenge</h4><p>Take the results of the project in Chapter 36. Write a complete six-page paper in the style of your target journal. Give it to two people: one expert and one friend from another field. Ask both to write down the main result in one sentence. Compare the two sentences with yours.</p></section><section class="box quiz"><h4>Quick check</h4><div class="q" data-a="1"><p><b>1.</b> What is most often missing in a weak abstract?</p><button class="opt"><b>A</b> <span>The name of the solver</span></button><button class="opt"><b>B</b> <span>The main result with a number</span></button><button class="opt"><b>C</b> <span>A list of all methods</span></button><p class="ex">Readers decide with this sentence whether to go on.</p></div><div class="q" data-a="1"><p><b>2.</b> A reviewer misunderstood your model. What is the best reaction?</p><button class="opt"><b>A</b> <span>Explain in the letter that the reviewer is wrong</span></button><button class="opt"><b>B</b> <span>Improve the text so that nobody can misunderstand it, and say so</span></button><button class="opt"><b>C</b> <span>Ignore the comment</span></button><p class="ex">Other readers would have the same problem.</p></div><div class="q" data-a="0"><p><b>3.</b> Why should a script create the tables of a paper?</p><button class="opt"><b>A</b> <span>Copied numbers become wrong when the experiments change</span></button><button class="opt"><b>B</b> <span>It looks more modern</span></button><button class="opt"><b>C</b> <span>Journals demand it</span></button><p class="ex">The table is always equal to the newest results.</p></div><p class="keyp"><em>Key.</em> <b>1</b> B: Readers decide with this sentence whether to go on.  <b>2</b> B: Other readers would have the same problem.  <b>3</b> A: The table is always equal to the newest results.</p></section><section class="box try"><h4>Your turn</h4><ol>
+<li>Write the six-sentence abstract for a project of your own.</li>
+<li>Run the "dangerous words" test on your last report.</li>
+<li>Put one of your old projects on GitHub so that a friend can run it with three commands.</li>
+</ol></section><details class="box answer"><summary>Answers</summary><p>An example for the first question, for the waste study of Chapter 28 (numbers from that chapter's simulation): <em>Cities empty waste bins on fixed days, although bins fill at different speeds. Sensors tell us how full they are, but it is unclear which bins to visit when several are nearly full. We propose a rule with "must" bins, which would overflow soon, and "may" bins, which are close to them. We test it in a simulation with 45 bins over 120 days. Compared with emptying all bins every two days, it drives about 3% less and cuts overflows from 0.23 to 0.14 bins per day, with fewer than half of the visits. Cities can gain most of the value of sensors with a rule that a dispatcher can understand.</em></p></details><section class="box papers"><h4>Read next</h4><ul>
+<li>G. D. Gopen and J. A. Swan (1990), <em>The Science of Scientific Writing</em>, American Scientist 78. How readers read.</li>
+<li><a href="https://credit.niso.org/">The CRediT taxonomy</a>, and <a href="https://thinkchecksubmit.org/">Think. Check. Submit.</a></li>
+<li>M. D. Wilkinson et al. (2016), <a href="https://doi.org/10.1038/sdata.2016.18"><em>The FAIR Guiding Principles for scientific data management and stewardship</em></a>, Scientific Data 3.</li>
+<li>Book: J. M. Williams and J. Bizup, <em>Style: Lessons in Clarity and Grace</em> (Pearson).</li>
+</ul></section><div class="acts"><button class="btn" id="done">Mark chapter as finished</button></div><div class="pn"><a class="btn" href="34-experiments.html">← 34. Computational Experiments That Convince</a><a class="btn pr" href="36-research-project.html">36. A Complete Research Project →</a></div></main></div><script src="widgets.js"></script><script src="app.js"></script></body></html>

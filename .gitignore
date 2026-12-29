@@ -1,0 +1,6 @@
+node_modules/
+build/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+docs/print.html

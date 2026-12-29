@@ -1,0 +1,19 @@
+figure.figsize: 6.4, 3.5
+figure.dpi: 150
+savefig.dpi: 150
+savefig.bbox: tight
+font.family: serif
+font.serif: Source Serif 4, Liberation Serif, DejaVu Serif
+font.size: 10.5
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['1f5fa8','d9480f','0f7b6c','b3185a','7a3ea8','b58900'])
+axes.titleweight: bold
+axes.titlesize: 11
+axes.edgecolor: 777777
+axes.grid: True
+grid.color: e6e6e6
+grid.linewidth: 0.7
+axes.axisbelow: True
+legend.frameon: False
+image.cmap: viridis
